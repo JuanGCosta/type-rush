@@ -45,25 +45,6 @@ mais rápido seu carro avança na pista.
 O objetivo é superar os adversários combinando
 velocidade e precisão.
 
-## ⚙️ Executando localmente
-
-Requisito: Node.js 18 ou superior.
-
-git clone https://github.com/JuanGCosta/type-rush.git
-cd type-rush
-npm start
-
-Acesse http://localhost:3000
-
-## 🚀 Futuras implementações
-
-- Ranking global.
-- Perfis de jogadores.
-- Matchmaking público.
-- Novas pistas.
-- Novas personalizações.
-- Melhorias na proteção contra trapaças.
-
 ## 👨‍💻 Desenvolvedor
 
 Juan Gabriel da Costa
